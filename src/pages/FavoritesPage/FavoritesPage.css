@@ -1,0 +1,20 @@
+.favorites-page {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.favorites-page__title {
+    margin: 0 0 24px;
+    font-size: 30px;
+}
+
+.favorites-page__list {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.favorites-page__empty {
+    font-size: 20px;
+}

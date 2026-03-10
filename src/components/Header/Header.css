@@ -1,0 +1,37 @@
+.header {
+    background-color: #222222;
+    padding: 20px 0;
+    margin-bottom: 30px;
+}
+
+.header__box {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.header__title {
+    margin: 0;
+    color: #ffffff;
+    font-size: 28px;
+}
+
+.header__nav {
+    display: flex;
+    gap: 12px;
+}
+
+.header__link {
+    color: #ffffff;
+    text-decoration: none;
+    background-color: #464646;
+    padding: 8px 14px;
+    border-radius: 8px;
+}
+
+.header__link:hover {
+    background-color: #5a5a5a;
+}
